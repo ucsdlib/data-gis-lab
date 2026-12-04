@@ -1,25 +1,10 @@
-# Licensing Esri Streetmap Premium for offline use
-The following steps are intended for the University of California Esri Consortium. The Administrative Steps are specifically for those who have purchased Esri Streetmap Premium through UCOP as part of the Esri consortium. The user steps for authorization from a connected and disconnected computer could be adjusted and applied to support any campus with access to an Esri Streetmap Premium License.
+# Accessing Esri Streetmap Premium, including for offline use
+The following steps are intended for users who wish to authorize ArcGIS Pro to use the StreetMap Premium (SMP) data in either a connected or disconnected computer environment and how to download a region of the SMP data to use.  You can also see the lastest Esri Documentation on [Getting Started with a StreetMap Premium Mobile map package](https://doc.esri.com/en/arcgis-pro/latest/help/data/streetmap-premium/get-started-with-streetmap-premium-mmpk.html)
 
-[Administrative Steps for Esri License Administrators](#Administrative-Steps-for-Esri-License-Administrators)\
 [User Setup for authorization with a CONNECTED computer](#User-Setup-for-authorization-with-a-CONNECTED-computer)\
 [User Setup for authorization with a DISCONNECTED computer](#User-Setup-for-authorization-with-a-DISCONNECTED-computer)\
 [Download Streetmap Premium data from ArcCatalog to local machine](#Download-Streetmap-Premium-data-from-ArcCatalog-to-local-machine)
 
-
-## Administrative Steps for Esri License Administrators  
-1. Reach out to Mono Simeone at UCSF for an authorization number that can be shared with up to 50 users to authorize Streetmap Premium on a desktop. Mono has already licensed 50 authorizations numbers for each campus that has purchased StreetMap Premium under the UCOP licnese.
-
-OR if you have access to the UCOP MyEsri space
-
-1. Set active Organization to:  University of California, Office of the President (UCOP)
-2. From top menu, click **Licensing**
-3. From left menu, click **Authorizations** under License Information
-4. Search Streetmap Premium in the search box.
-5. Click **Details** next to Streetmap Premium North America for Pro.
-6. Search for your Campus Name and Copy the Authorization number  
-
- <div align="center"><img src="../images/SMP-LicenseingSMP-123_SingleUse.png" widtch = 15></div>   
 
 ## User Setup for authorization with a CONNECTED computer
 If you can have the computer you are setting up SMP connected to the internet for the authorization process, follow these steps. If the computer is already in a disconnected state, follow the setup for [User Setup for authorization with a disconnected computer](#User-Setup-for-authorization-with-a-disconnected-computer)
