@@ -52,8 +52,12 @@ There are several ways to install the Streetmap Premium data locally to your mac
 In order to install the data, you must be connected to an environment. Then can disconnect and geocode or transfer to your disconnected computer. 
 
 1. Open and sign into ArcGIS Pro
-2.	From within Pro, open your Catalog box and search for StreetMap Premium California (or whatever geography you need that falls within North America). The SMP data in ArcGIS Online is available as map packages. When you add the package to your Pro project and it downloads the SMP data to your computer. You can search for any geographic region in North America.
+2.	From within Pro, open your Catalog box.
+3.	(1) Select Portal
+4.	(2) Search ArcGIS Online (cloud icon)
+5.	(3) Type California StreetMap Premium (or whatever geography you need that falls within North America).
+6.	Double click and add the SMP data to your Pro project. It downloads the SMP data to your computer and saves the data locally. 
 
- <div align="center"><img src="../images/SMP-Catalog-data-download.png" widtch = 5></div>  
+ <div align="center"><img src="../images/SMP-Pro-data-access.PNG" widtch = 5></div>  
  
 4.	With the data now local, you can geocode and do routing using the local data. You must be intentional about choosing the local resources.  For example, for geocoding, they need to make sure and use the USA locator. That is the one that comes with SMP for US data. The ArcGIS World Geocoding Service uses data from ArcGIS Online.
